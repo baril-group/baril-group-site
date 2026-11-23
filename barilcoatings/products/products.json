@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-16",
+  "generated": "2026-11-23",
   "source": "data.barilcoatings.com",
   "languages": [
     "nl",
@@ -19,10 +19,6 @@
     "steelkote": {
       "name": "SteelKote",
       "color": "#f08900"
-    },
-    "baril": {
-      "name": "Baril",
-      "color": "#174c3f"
     },
     "aquaran": {
       "name": "Aquaran",
@@ -2991,56 +2987,6 @@
         "Ondergrond": [
           "Onbehandeld staal",
           "Verzinkt staal"
-        ],
-        "Componenten": [
-          "1 component coating"
-        ],
-        "Glans": [
-          "Mat <15 GU"
-        ],
-        "Chemie": [
-          "Polyurethaan"
-        ],
-        "Productsoort": [
-          "Coatings"
-        ]
-      }
-    },
-    {
-      "code": "220",
-      "brand": "baril",
-      "related": [
-        "Thinner"
-      ],
-      "cats": [
-        "steelkote"
-      ],
-      "name": "PoluRan MC Zimox",
-      "desc": "SteelKote MC HS Zinc is een high-build zinkrijke primer voor gestraald staal, die een extreme corrosieweerstand verschaft. 846 SteelKote MC HS Zinc is geformuleerd voor eenvoudige applicatie. De specifieke kenmerken maken uitharding bij lage temperaturen mogelijk en geven weerstand tegen scheuren bij een hoge laagdikte. Biedt extreme mechanische eigenschappen.\n\nThinner",
-      "sds": [
-        "sk_SK",
-        "ru_RU",
-        "nl_BE",
-        "de_DE",
-        "nl_NL",
-        "en_US",
-        "ro_RO",
-        "en_GB",
-        "fr_BE",
-        "fr_FR",
-        "pl_PL",
-        "it_IT",
-        "en_EU"
-      ],
-      "name_en": "PoluRan MC Zimox",
-      "desc_en": "One component anti corrosion moisture cure polyurethane zinc/mio primer at low temperatures. Scratch, impact and wear resistant. High solid primer on SA2½ blasted steel, ST2 pre-treated and hand derusted steel substrates with excellent\r\ncorrosion control. Perfect first coat in marine applications under and above waterline.\n\nThinner PU 5801",
-      "name_pl": "PoluRan MC Zimox",
-      "desc_pl": "Podkład cynkowy 846 SteelKote MC HS to wysokowartościowy, bogaty w cynk podkład na oczyszczoną stal, oparty na technologii DCC, zapewniający ekstremalną odporność na korozję i podcięcia korozyjne. Podkład cynkowy 846 SteelKote MC HS Zinc Primer został opracowany z myślą o łatwości aplikacji. Właściwości umożliwiają utwardzanie w niskiej temperaturze i odporność na pękanie błota przy dużej grubości warstwy. Podkład cynkowy 846 SteelKote MC HS Zinc Primer oferuje ekstremalne właściwości mechaniczne.\n\nThinner PU 5801",
-      "name_ro": "PoluRan MC Zimox",
-      "desc_ro": "846 SteelKote MC HS Zinc Primer este un grund bogat în zinc de mare putere de acoperire pe oțel sablat, bazat pe tehnologia DCC, care asigură o rezistență extremă la coroziune și o subcotare a coroziunii. 846 SteelKote MC HS Zinc Primer 846 este formulat pentru a fi ușor de aplicat. Caracteristicile permit polimerizarea la temperaturi scăzute și rezistența la crăparea noroiului la o grosime mare a peliculei. Primerul de zinc 846 SteelKote MC HS oferă proprietăți mecanice extreme.\n\nThinner PU 5801",
-      "attrs": {
-        "Ondergrond": [
-          "Onbehandeld staal"
         ],
         "Componenten": [
           "1 component coating"
